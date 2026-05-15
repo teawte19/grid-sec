@@ -1,13 +1,12 @@
-Grid Security Dashboard
+**Grid Security Dashboard**
 
 A responsive and interactive Grid Security Dashboard developed using HTML5, CSS, and JavaScript. This project was created to monitor grid activity, display analytics, manage alerts, and visualize real-time system information through a clean and modern user interface.
 
 The entire project is built inside a single index.html file where HTML structure, CSS styling, and JavaScript functionality are integrated together. The project focuses on frontend development concepts, responsive UI design, and dynamic webpage interactions.
 
-
 ---
 
-Features
+**Features**
 
 Responsive dashboard design
 
@@ -25,11 +24,9 @@ Mobile-friendly layout
 
 Modern dashboard interface
 
-
-
 ---
 
-Technologies Used
+**Technologies Used**
 
 HTML5
 
@@ -41,23 +38,22 @@ Tailwind CSS
 
 Chart.js
 
-
-
 ---
 
-Project Structure
+**Project Structure**
 
 grid-security-dashboard/
 index.html
 
-
 ---
 
-Functionalities
+**Functionalities**
 
 Dashboard Monitoring
 
-Displays:
+---
+
+**Displays:**
 
 Grid status
 
@@ -67,21 +63,7 @@ Sensor updates
 
 Power usage information
 
-
 Analytics Section
-
-Shows graphical representation of:
-
-Energy usage
-
-Grid performance
-
-System activity
-
-
-Alerts Panel
-
-Displays:
 
 Security warnings
 
@@ -89,8 +71,15 @@ System alerts
 
 Unauthorized access notifications
 
+Shows graphical representation of:
+Energy usage,
+Grid performance
+System activity
+Alerts Panel
 
-Theme Toggle
+---
+
+**Theme Toggle**
 
 Allows users to switch between:
 
@@ -98,11 +87,9 @@ Dark mode
 
 Light mode
 
-
-
 ---
 
-How the Project Works
+**How the Project Works**
 
 HTML5 is used to create the webpage structure.
 
@@ -112,29 +99,21 @@ JavaScript is used to handle interactivity, theme switching, charts, alerts, and
 
 Chart.js is used to create visual analytics graphs.
 
-
-
 ---
 
-How to Run the Project
+**How to Run the Project**
 
 1. Download or clone the repository
 
-
-
-git clone https://github.com/your-username/grid-security-dashboard.git
+   git clone: https://github.com/teawte19/grid-sec
 
 2. Open the project folder
 
-
 3. Run the index.html file in any browser
-
-
-
 
 ---
 
-Learning Outcomes
+**Learning Outcomes**
 
 Through this project, I improved my skills in:
 
@@ -150,11 +129,9 @@ Data visualization using charts
 
 Frontend project organization
 
-
-
 ---
 
-Future Improvements
+**Future Improvements**
 
 Convert the project into a full React application
 
@@ -166,12 +143,9 @@ Add authentication system
 
 Improve performance and scalability
 
-
-
 ---
 
-Author
+**Author**
 
-Developed by Teju
+Developed by Tejaswini S
 Electronics and Communication Engineering Student
-Aspiring Software Engineer
