@@ -48,9 +48,7 @@ Chart.js
 Project Structure
 
 grid-security-dashboard/
-│
-├── index.html
-└── README.md
+index.html
 
 
 ---
